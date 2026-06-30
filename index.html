@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Husain 🎂💙</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ========= STARS ========= -->
+
+<div id="stars"></div>
+
+<!-- ========= DOB SCREEN ========= -->
+
+<section id="dobScreen" class="screen active">
+
+<div class="glass">
+
+<h1>🎂 Husain Birthday Surprise 🎂</h1>
+
+<p class="subtitle">
+Welcome ❤️
+<br><br>
+Please Enter Your Date Of Birth
+</p>
+
+<input
+type="text"
+id="dob"
+placeholder="DD/MM/YYYY"
+maxlength="10">
+
+<button id="verifyBtn">
+VERIFY ❤️
+</button>
+
+<p id="error"></p>
+
+</div>
+
+</section>
+
+<!-- ========= HAPPY SCREEN ========= -->
+
+<section id="happyScreen" class="screen">
+
+<canvas id="fireworksCanvas"></canvas>
+
+<div class="balloons">
+
+<span class="balloon b1">🎈</span>
+<span class="balloon b2">🎈</span>
+<span class="balloon b3">🎈</span>
+<span class="balloon b4">🎈</span>
+<span class="balloon b5">🎈</span>
+<span class="balloon b6">🎈</span>
+
+</div>
+
+<h1 class="birthdayTitle">
+
+🎉 HAPPY BIRTHDAY 🎉
+
+<br>
+
+HUSAIN ❤️
+
+</h1>
+
+<p class="birthdaySub">
+
+Ennoda Blessing unaku eppothum undu 😂
+
+</p>
+
+<button id="wishBtn">
+
+MAKE YOUR WISH ✨
+
+</button>
+
+</section>
+
+<!-- ========= WISH SCREEN ========= -->
+
+<section id="wishScreen" class="screen">
+
+<h1>
+
+Close Your Eyes ❤️
+
+</h1>
+
+<div class="cake">
+
+🎂
+
+</div>
+
+<div id="candle">
+
+🕯️
+
+</div>
+
+<input
+
+type="text"
+
+id="wishInput"
+
+placeholder="Write Your Wish...">
+
+<button id="blowBtn">
+
+BLOW THE CANDLE 💨
+
+</button>
+
+</section>
+
+<!-- ========= FINAL SCREEN ========= -->
+
+<section id="finalScreen" class="screen">
+
+<div class="backgroundBlur">
+
+<img
+
+src="husain.jpg."
+
+alt="husain">
+
+</div>
+
+<div class="photoFrame">
+
+<img
+
+src="husain.jpg"
+
+alt="husain">
+
+</div>
+
+<div class="messageBox">
+
+<div class="scrollMessage">
+
+<h1>
+
+❤️ HAPPY BIRTHDAY MY BEST FRIEND ❤️
+
+</h1>
+
+<p>
+
+Hii Eruma ❤️
+
+<br><br>
+
+Wish You Many More Happy Returns Of The Day 🎂🥳
+
+<br><br>
+
+Eppayume Un Life La Nee Nalla Irukanum.
+
+<br><br>
+
+Eppayume Santhoshama Sirichite Irukanum 😊
+
+<br><br>
+
+Apram...
+
+Eppayume Naan Than Unnoda First Best Friend 😌❤️
+
+<br><br>
+
+Itha Mandaila Nalla Yethiko 😂
+
+<br><br>
+
+Ennoda Good Times La Irunthurukiyo Illayo...
+
+<br><br>
+
+Ennoda Bad Times La Eppayume En Kooda Irunthuruka 🤝❤️
+
+<br><br>
+
+Thank You Solla Manasu Irunthalum...
+
+<br><br>
+
+Atha Solli Unna Thoorama Vaikka Virumbala 🫂
+
+<br><br>
+
+ivloo Naal En Thollai Ellathayum Poruthukita 😌
+
+<br><br>
+
+Inymel Atha Apdiyea Maintain Pannu 😂
+
+<br><br>
+
+Intha Website Ah Na Unakagavea Create Panna 💻✨
+
+<br><br>
+
+Periya Developer Illanalum...
+
+<br><br>
+
+Ithu Unna Surprise Pannumnu Nenaikuren ❤️
+
+<br><br>
+
+Once Again...
+
+<br><br>
+
+🎂 HAPPY BIRTHDAY ERUMA 🎂
+
+<br><br>
+
+❤️ YOU ARE ALWAYS MY BEST FRIEND AND ANNOYING FRIEND TOO ❤️
+
+<br><br>
+
+— Abi 💙
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Floating Hearts -->
+
+<div id="hearts"></div>
+
+<!-- Fireworks Sound -->
+
+<audio id="fireSound">
+
+<source src="fireworks.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- Background Music (Optional) -->
+
+<audio id="bgMusic" loop>
+
+<source src="birthday.mp3" type="audio/mpeg">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
